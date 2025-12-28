@@ -1,0 +1,34 @@
+package swaglagslogin;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class page1 {
+	
+	
+     @FindBy(xpath = "//input[@placeholder='Username']") private WebElement	UN;
+     @FindBy(xpath = "//input[@placeholder='Password']") private WebElement	PWD;
+     @FindBy(xpath = "//input[@type='submit']") private WebElement	LOGIN;
+     
+	
+	
+	page1(WebDriver driver){
+		
+		PageFactory.initElements(driver, this);
+		
+	}
+	
+	public void swaglagsUN(String username) {
+		UN.sendKeys(username);
+	}
+	public void swaglagsPWD(String password) {
+		PWD.sendKeys(password);
+	}
+	public void swaglagsLOGIN() {
+		
+		LOGIN.click();
+	}
+
+}
