@@ -33,7 +33,7 @@ public class Armtrong_number {
 
 public static void main(String[] args) {
 	
-	int armno=234;
+	int armno=153;
 	
 	int add=0; 
 	
@@ -48,12 +48,14 @@ public static void main(String[] args) {
 	
 	if(add==armno) {
 		
+		
+	
 		System.out.println("given no is armstrong no");
 		
 	}
 	else {
 		
-		System.out.println("::dedeee");
+		System.out.println("given no is not armstrong no");
 	}
 }
 	

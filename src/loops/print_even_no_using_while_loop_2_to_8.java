@@ -38,15 +38,11 @@ public class print_even_no_using_while_loop_2_to_8 {
 //		}
 //		while(i<=8);
 		
-		int i=2;
+	
 		
-	 do{
-			
-			System.out.println(i);
-			i=i+2;
-			
-		}while(i<=8);
-	 
+		
+	
+	  
 		
 		
 

@@ -28,9 +28,10 @@ public class Sample5_String_class_methods2 {
 		System.out.println("=================");
 		
 		
+		
 		for(int i=0; i<=ar.length-1; i++) {
 			
-			System.out.println(ar[i]);
+		 System.out.println(ar[i]);
 			
 		}
 	}

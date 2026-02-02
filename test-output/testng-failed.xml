@@ -3,15 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="PRACTICEE.POM4T">
+      <class name="Testng.Assert_Assertequals">
         <methods>
-          <include name="quitbrowser"/>
-          <include name="mainpage"/>
-          <include name="openbrowser"/>
-          <include name="logout"/>
-          <include name="loginpage"/>
+          <include name="TC1"/>
         </methods>
-      </class> <!-- PRACTICEE.POM4T -->
+      </class> <!-- Testng.Assert_Assertequals -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

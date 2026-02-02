@@ -41,28 +41,21 @@ public class Sample5_Switch {
 	
 	public static void main(String[] args) {
 		
-		switch(1) {
+		switch(3) {
 		
-		case 1 : System.out.println("Hi from shuham");
+		case 1:System.out.println("Hi from shubham");
 		break;
 		
-		case 2 : System.out.println("Hi from manish");
+		case 2:System.out.println("Hi from anurag");
 		break;
 		
-		case 3 : System.out.println("Hi from ganesh");
+		case 3:System.out.println("Hi from mayur");
 		break;
 		
-		default : System.out.println("deeuededie");
+		case 4:System.out.println("Hi from pras");
+		break;
+		
 		}
-		
-		
-		
-	
-	  
-	 
-	  
-	
-	  
 	}
 	
 	

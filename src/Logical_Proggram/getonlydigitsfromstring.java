@@ -6,10 +6,10 @@ public class getonlydigitsfromstring {
 		
 	
 		
-		String S1="Shubham10000";
+//		String S1="Shubham10000";
 		
-	    String no = S1.substring(7);
-	    System.out.println(no);
+//	    String no = S1.substring(7);
+//	    System.out.println(no);
 	    
 		
 		
@@ -23,7 +23,10 @@ public class getonlydigitsfromstring {
 		
 		
 		
+   String s1="Shubh123456432";
    
+   String S112 = s1.substring(5);
+   System.out.println(S112);
    
    
    

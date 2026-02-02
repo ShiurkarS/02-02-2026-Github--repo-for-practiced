@@ -65,31 +65,25 @@ public class find_2nd_HighestNumberFromArrays{
 	
 	public static void main(String[] args) {
 		
-		int ar[]= {10,11,14,13,15,15};
+		
+		int ar[]= {10,11,13,12,14};
 		
 		TreeSet<Integer>tr=new TreeSet<>();
 		
-		for(int i=0; i<=ar.length-1; i++) {
+		for(int i=1; i<=ar.length-1; i++) {
 			
-//			int S1 = ar[i];
-			
-			for(int S11:ar) {
+			for(int SS:ar) {
 				
-				tr.add(S11);
+				tr.add(SS);
+				
+				
 				
 				
 			}
-			
-			
-			
+			System.out.println(tr.pollLast()-1);
 			
 		}
 		
-		System.out.println(tr.pollLast()-1);
-		
-		ArrayList<Integer>arr=new ArrayList<>(tr);
-		
-		System.out.println(arr.get(arr.size()-2));
 	}
 	
 	

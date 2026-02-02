@@ -42,16 +42,7 @@ public class ex5_getalldatainrow {
 		
 	   
 		
-		int rowno = SH.getRow(1).getLastCellNum()-1;
 		
-		for(int i=0; i<=rowno; i++) {
-			
-			String value = SH.getRow(1).getCell(i).getStringCellValue();
-			
-		     System.out.println(value);
-			
-			
-		}
 		
 	      
 	     

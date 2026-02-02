@@ -17,15 +17,12 @@ public class Reverse_No {
 		
 		
 		
-		
-		
-	int num1=12345;
-	int num2=54321;
-	
-	num1=num2;
-	
-	System.out.println(num1);
-		
+int num1=123456789;
+int num2=987654321;
+
+num1=num2;
+
+System.out.println(num1);
 		
 		
 		

@@ -20,33 +20,13 @@ public class Compare_Tow_Arrays{
 		
 		
 		
-	int ar[]= {10,11,12,13,15,14};
-	int ar2[]= {15,14,13,12,11,10};
-	
-	Arrays.sort(ar);
-	Arrays.sort(ar2);
-	System.out.println(ar.equals(ar2));
-	
-	
-	
-	String S1="SHUBHAMSHUBHAM";
-	String S2="SHIIIII";
-	
-	
-	if(S1==S2) {
-		
-		
-		System.out.println("given strings are same");
-	}
-	else {
-		
-		System.out.println("given strings are not same");
-	}
-	
+int ar[]= {10,12,11,13,14,15};
+int ar2[]= {15,13,12,11,10,14};
 
-	
-		
-	
+Arrays.sort(ar);
+Arrays.sort(ar2);
+
+System.out.println(Arrays.equals(ar, ar2));
 
 		
 	

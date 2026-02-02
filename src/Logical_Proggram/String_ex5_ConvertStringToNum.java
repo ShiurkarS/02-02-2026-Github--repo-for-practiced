@@ -11,11 +11,11 @@ public class String_ex5_ConvertStringToNum {
 		
 		
 		
-		String S1="100";
-		int S2 = Integer.parseInt(S1);
-		System.out.println(S2+100);
-		
-		
+      String S1="1001";
+      int S11 = Integer.parseInt(S1);
+      
+      System.out.println(S11+499);
+	 
 		
 		
 		

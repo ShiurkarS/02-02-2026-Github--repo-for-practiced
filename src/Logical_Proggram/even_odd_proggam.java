@@ -24,22 +24,20 @@ public class even_odd_proggam {
 		
    
 		
-		
-	int  no1=14;
-	
-
-	
-	if(no1%2==0) {
-		
-		System.out.println("given no is even");
-		
-	}
-	else {
-		System.out.println("Given no is not armstrong no");
-	}
-
-		
-		
+   int num=14;
+   
+   if(num%2==0) {
+	   
+	   System.out.println("Given no is odd");
+   }
+   else {
+	   
+	   System.out.println("Given no is even");
+   }
+   
+ 
+   
+   
 		
 		
 		

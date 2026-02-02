@@ -48,26 +48,30 @@ public class ex_9getdatabyverifyingcell {
 		
 		FileInputStream file=new FileInputStream("C:\\Users\\shubham shiurkar\\Documents\\ex9 excelsheet.xlsx\\");
 	     Sheet SH = WorkbookFactory.create(file).getSheet("Sheet1");
+	     
 	     Cell S1 = SH.getRow(0).getCell(0);
 	     
 	     CellType type = S1.getCellType();
 	     
+	     
+	     
 	     if(type==CellType.NUMERIC) {
 	    	 
-	    	 System.out.println(S1.getNumericCellValue());
-	    	 
+	    	 System.out.println("get numerice cell value");
 	    	 
 	     }
 	     else if(type==CellType.STRING) {
 	    	 
-	    	 System.out.println(S1.getStringCellValue());
+	    	 System.out.println("get string cell value");
 	    	 
 	     }
 	     else if(type==CellType.BOOLEAN) {
 	    	 
-	    	 System.out.println(S1.getBooleanCellValue());
+	    	 System.out.println("get bvoolean cell value");
 	    	 
 	     }
+	     
+	    
 	    
 	     
 	     

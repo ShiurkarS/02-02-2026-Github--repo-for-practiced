@@ -17,19 +17,38 @@ public class example1_Accept_Input_From_User{
 //		System.out.println("your age is"+  age);
 		
 		
-	
-	Scanner sce=new Scanner(System.in);
-  
-	System.out.println("what is your name: ");
-	String name = sce.next();
-	
-	System.out.println("your name is : "+name);
-	
-	System.out.println("what is your age: ");
-	
-	int age = sce.nextInt();
-	
-	System.out.println("your age is: "+age);
+    
+		
+		Scanner SS=new Scanner(System.in);
+		System.out.println("what is your name: ");
+		String name = SS.next();
+		System.out.println(name);
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
 	
 	
 	

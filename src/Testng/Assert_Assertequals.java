@@ -6,13 +6,17 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class Assert_Assertequals{
+	
+	
 	@Test
-	public void TC1() {
+	public void M1() {
 		
-		String acxtualtest="SHUBHAM";
-		String expectedtest="ON";
 		
-		Assert.assertEquals(acxtualtest, expectedtest,"Given strings are different");
+		String expected="Shubham";
+		String actual="mayur";
+		
+		
+		Assert.assertEquals(expected, actual,"both are same");
 		
 	}
 	
